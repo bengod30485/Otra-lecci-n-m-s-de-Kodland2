@@ -1,0 +1,6 @@
+name = input("Ingresa un nombre:")
+
+name_lenght = len(name)
+
+print("*" * name_lenght * 3, "\n*", name, "*\n", "*" * name_lenght *3)
+
